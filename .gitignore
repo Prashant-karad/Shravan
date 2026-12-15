@@ -1,0 +1,16 @@
+# secrets
+.env
+
+# dependencies / environments
+node_modules/
+.venv/
+
+# generated or cached media
+out/
+.cache/
+/demo-video/
+
+# local drafts not part of the submission
+/video/
+/deck/
+__pycache__/
